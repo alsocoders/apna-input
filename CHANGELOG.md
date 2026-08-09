@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.1.4 — 2026-08-09
+
+### Fixed
+
+- `ApnaOtpInput` — validation error message spacing and `invalidMessage` / `errorText` display logic
+
+## 0.1.3 — 2026-08-04
+
+### Fixed
+
+- `ApnaOtpInput` — `invalidMessage` no longer forces error styling when `invalid` is false
+
 ## 0.1.2 — 2026-08-04
 
 ### Fixed

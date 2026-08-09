@@ -1,6 +1,6 @@
 {
   "name": "@alsocoder/apna-input",
-  "version": "0.1.2",
+  "version": "0.1.4",
   "description": "React input, textarea, and OTP components with format presets, adornments, and CSS customization.",
   "license": "MIT",
   "author": "Also Coder (https://alsocoder.com)",

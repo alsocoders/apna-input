@@ -218,10 +218,14 @@ export function ApnaOtpInput({
   }
 
   const resolvedErrorMessage =
-    invalidMessage ??
     errorText ??
-    (error ? (typeof error === "string" ? error : error.message) : undefined)
-  const showInvalid = Boolean(invalid || resolvedErrorMessage)
+    (error
+      ? typeof error === "string"
+        ? error
+        : error.message
+      : undefined) ??
+    (invalid ? invalidMessage : undefined)
+  const showInvalid = Boolean(invalid || error || errorText)
 
   const resolvedGroups = groups ?? [length]
   const showSeparator = separator !== false && resolvedGroups.length > 1
