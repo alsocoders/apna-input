@@ -7,3 +7,10 @@ dist/
 playground/node_modules/
 playground/dist/
 playground/tsconfig.tsbuildinfo
+
+# Added by local GitHub backup
+*.zip
+gdrive_token.json
+unity/
+*.glb
+*.blend

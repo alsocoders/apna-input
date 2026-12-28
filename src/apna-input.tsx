@@ -72,6 +72,7 @@ export function ApnaInput({
   defaultValue = "",
   onValueChange,
   onChange,
+  onPaste,
   onInvalid,
   type,
   inputMode,
@@ -191,6 +192,11 @@ export function ApnaInput({
   }
 
   function handlePaste(event: React.ClipboardEvent<HTMLInputElement>) {
+    onPaste?.(event)
+    if (event.defaultPrevented) {
+      return
+    }
+
     if (!hasInputRules) {
       return
     }
@@ -220,6 +226,16 @@ export function ApnaInput({
       })
     ) {
       inputRef.current.setCustomValidity("")
+    }
+
+    if (onChange) {
+      input.value = nextValue
+      const syntheticEvent = {
+        ...event,
+        target: input,
+        currentTarget: input,
+      } as unknown as React.ChangeEvent<HTMLInputElement>
+      onChange(syntheticEvent)
     }
   }
 

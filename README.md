@@ -175,3 +175,8 @@ npm run dev
 ## License
 
 MIT
+
+## Backup metadata
+
+- Local source path: `D:\Packages\ApnaInput`
+- GitHub repository: `alsocoders/apna-input`
